@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1520" width="2000" height="1520" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1D4ED8"/>
+    </marker>
+    <linearGradient id="hdr-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#173D32"/>
+      <stop offset="100%" stop-color="#1F4E40"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="2000" height="1520" fill="#FFFFFF"/>
+
+  <!-- Top Header Banner -->
+  <rect x="40" y="24" width="1920" height="82" rx="12" fill="url(#hdr-grad)" filter="url(#shadow)"/>
+  <text x="72" y="60" font-size="28" font-weight="700" fill="#FFFFFF">Arquitetura de Software — Sistema Arborize (Modelo C4 • Sprint 3)</text>
+  <text x="72" y="88" font-size="14.5" fill="#D1FAE5">Visão Integrada de Contexto (Nível 1), Contêineres (Nível 2) e Componentes da API Backend (Nível 3) — AMMA Quixadá &amp; IFCE</text>
+  <rect x="1675" y="42" width="250" height="44" rx="8" fill="#2A604F" stroke="#6EE7B7" stroke-opacity="0.45"/>
+  <text x="1800" y="70" font-size="15" font-weight="700" fill="#ECFDF5" text-anchor="middle">Notação C4 Model (L1–L3)</text>
+
+  <!-- LEVEL 1: ACTORS (4 Person Cards) -->
+  <!-- Person 1: Cidadão -->
+  <g filter="url(#shadow)">
+    <rect x="68" y="168" width="325" height="132" rx="14" fill="#08427B" stroke="#052E56" stroke-width="1.5"/>
+    <circle cx="230" cy="148" r="24" fill="#08427B" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="230" cy="141" r="8" fill="#FFFFFF"/>
+    <path d="M 216 160 C 218 151, 242 151, 244 160" fill="#FFFFFF"/>
+    <text x="230" y="196" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Cidadão</text>
+    <text x="230" y="215" font-size="12.5" fill="#BFDBFE" text-anchor="middle">[Pessoa • Papel: CIDADAO]</text>
+    <text x="230" y="238" font-size="12.5" fill="#F1F5F9" text-anchor="middle">Usa Assistente de Plantio, solicita mudas</text>
+    <text x="230" y="255" font-size="12.5" fill="#F1F5F9" text-anchor="middle">e substituição de invasoras, acompanha</text>
+    <text x="230" y="272" font-size="12.5" fill="#F1F5F9" text-anchor="middle">protocolos e acessa Biblioteca/Eventos/Sobre.</text>
+  </g>
+
+  <!-- Person 2: Funcionário / Técnico AMMA -->
+  <g filter="url(#shadow)">
+    <rect x="421" y="168" width="325" height="132" rx="14" fill="#08427B" stroke="#052E56" stroke-width="1.5"/>
+    <circle cx="583" cy="148" r="24" fill="#08427B" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="583" cy="141" r="8" fill="#FFFFFF"/>
+    <path d="M 569 160 C 571 151, 595 151, 597 160" fill="#FFFFFF"/>
+    <text x="583" y="196" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Funcionário / Técnico AMMA</text>
+    <text x="583" y="215" font-size="12.5" fill="#BFDBFE" text-anchor="middle">[Pessoa • Papel: FUNCIONARIO_AMMA]</text>
+    <text x="583" y="238" font-size="12.5" fill="#F1F5F9" text-anchor="middle">Opera inventário arbóreo georreferenciado,</text>
+    <text x="583" y="255" font-size="12.5" fill="#F1F5F9" text-anchor="middle">aprova mudas (PDF), gerencia TCCAs, emite</text>
+    <text x="583" y="272" font-size="12.5" fill="#F1F5F9" text-anchor="middle">laudos de supressão e publica conteúdos.</text>
+  </g>
+
+  <!-- Person 3: Administrador AMMA -->
+  <g filter="url(#shadow)">
+    <rect x="774" y="168" width="325" height="132" rx="14" fill="#08427B" stroke="#052E56" stroke-width="1.5"/>
+    <circle cx="936" cy="148" r="24" fill="#08427B" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="936" cy="141" r="8" fill="#FFFFFF"/>
+    <path d="M 922 160 C 924 151, 948 151, 950 160" fill="#FFFFFF"/>
+    <text x="936" y="196" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Administrador da AMMA</text>
+    <text x="936" y="215" font-size="12.5" fill="#BFDBFE" text-anchor="middle">[Pessoa • Papel: ADMINISTRADOR_AMMA]</text>
+    <text x="936" y="238" font-size="12.5" fill="#F1F5F9" text-anchor="middle">Gerencia usuários institucionais (AMMA e</text>
+    <text x="936" y="255" font-size="12.5" fill="#F1F5F9" text-anchor="middle">gestores IFCE), monitora metas no dashboard</text>
+    <text x="936" y="272" font-size="12.5" fill="#F1F5F9" text-anchor="middle">e exporta relatórios gerenciais (PDF/CSV/XLSX).</text>
+  </g>
+
+  <!-- Person 4: Gestor e Bolsistas IFCE -->
+  <g filter="url(#shadow)">
+    <rect x="1127" y="168" width="325" height="132" rx="14" fill="#08427B" stroke="#052E56" stroke-width="1.5"/>
+    <circle cx="1289" cy="148" r="24" fill="#08427B" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="1289" cy="141" r="8" fill="#FFFFFF"/>
+    <path d="M 1275 160 C 1277 151, 1301 151, 1303 160" fill="#FFFFFF"/>
+    <text x="1289" y="196" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Gestor e Bolsistas IFCE</text>
+    <text x="1289" y="215" font-size="12.5" fill="#BFDBFE" text-anchor="middle">[Pessoa • GESTOR_IFCE / BOLSISTA_IFCE]</text>
+    <text x="1289" y="238" font-size="12.5" fill="#F1F5F9" text-anchor="middle">Gerenciam equipe de bolsistas, catálogo de</text>
+    <text x="1289" y="255" font-size="12.5" fill="#F1F5F9" text-anchor="middle">espécies nativas e movimentações/baixas</text>
+    <text x="1289" y="272" font-size="12.5" fill="#F1F5F9" text-anchor="middle">de estoque no viveiro municipal (filtros IFCE).</text>
+  </g>
+
+  <!-- SYSTEM BOUNDARY -->
+  <rect x="44" y="368" width="1440" height="1064" rx="16" fill="#F8FAFC" stroke="#475569" stroke-width="2.2" stroke-dasharray="10,6"/>
+  <rect x="68" y="1406" width="490" height="34" rx="6" fill="#173D32"/>
+  <text x="313" y="1428" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Sistema Arborize [Fronteira do Sistema de Software]</text>
+
+  <!-- Arrows: Actors -> SPA -->
+  <g stroke="#334155" stroke-width="1.8" stroke-dasharray="6,4" fill="none">
+    <path d="M 230 300 L 230 398" marker-end="url(#arrow)"/>
+    <path d="M 583 300 L 583 398" marker-end="url(#arrow)"/>
+    <path d="M 936 300 L 936 398" marker-end="url(#arrow)"/>
+    <path d="M 1289 300 L 1289 398" marker-end="url(#arrow)"/>
+  </g>
+  <g font-size="11.5" font-weight="600" fill="#1E293B" text-anchor="middle">
+    <rect x="120" y="328" width="220" height="24" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="230" y="344">Acessa portal público [HTTPS]</text>
+    <rect x="473" y="328" width="220" height="24" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="583" y="344">Opera painel técnico [HTTPS]</text>
+    <rect x="826" y="328" width="220" height="24" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="936" y="344">Gerencia plataforma [HTTPS]</text>
+    <rect x="1179" y="328" width="220" height="24" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="1289" y="344">Opera viveiro e equipe [HTTPS]</text>
+  </g>
+
+  <!-- CONTAINER 1: SPA Frontend -->
+  <g filter="url(#shadow)">
+    <rect x="68" y="400" width="1392" height="176" rx="12" fill="#1168BD" stroke="#0B4884" stroke-width="2"/>
+    <text x="764" y="430" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Aplicação Web SPA (Frontend)</text>
+    <text x="764" y="451" font-size="13" fill="#DBEAFE" text-anchor="middle">[Contêiner: Vue 3.5 (Composition API), TypeScript, Vite, Tailwind CSS v4, Pinia, Vue Router, Axios, MapLibre GL JS]</text>
+    <text x="764" y="471" font-size="12.5" fill="#EFF6FF" text-anchor="middle">Entrega interface responsiva (Mobile First no portal público / Desktop no backoffice) com Route Guards por papel, estado reativo e mapas georreferenciados.</text>
+
+    <!-- Frontend internal modules -->
+    <rect x="92" y="486" width="435" height="72" rx="8" fill="#0B4884" stroke="#60A5FA" stroke-opacity="0.45"/>
+    <text x="309" y="510" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Interface Pública (PublicLayout — Mobile First)</text>
+    <text x="309" y="530" font-size="11.5" fill="#DBEAFE" text-anchor="middle">Assistente de Plantio • Solicitação Mudas &amp; Substituição</text>
+    <text x="309" y="546" font-size="11.5" fill="#DBEAFE" text-anchor="middle">Acompanhamentos • Biblioteca • Eventos • Sobre Nós</text>
+
+    <rect x="546" y="486" width="435" height="72" rx="8" fill="#0B4884" stroke="#60A5FA" stroke-opacity="0.45"/>
+    <text x="763" y="510" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Painel Backoffice (AuthenticatedLayout)</text>
+    <text x="763" y="530" font-size="11.5" fill="#DBEAFE" text-anchor="middle">Dashboard • Inventário • Viveiro &amp; Movimentações • TCCAs</text>
+    <text x="763" y="546" font-size="11.5" fill="#DBEAFE" text-anchor="middle">Gestão de Mudas (PDF) • Supressão/Laudos • Usuários AMMA/IFCE</text>
+
+    <rect x="1000" y="486" width="436" height="72" rx="8" fill="#0B4884" stroke="#60A5FA" stroke-opacity="0.45"/>
+    <text x="1218" y="510" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Camada Cliente (Stores Pinia &amp; Services Axios)</text>
+    <text x="1218" y="530" font-size="11.5" fill="#DBEAFE" text-anchor="middle">Injeção JWT Bearer • Tratamento RFC 7807 (ProblemDetail)</text>
+    <text x="1218" y="546" font-size="11.5" fill="#DBEAFE" text-anchor="middle">Componentes Globais (Toast/Modal) • MapLibre GL JS</text>
+  </g>
+
+  <!-- Arrow: SPA -> Backend API -->
+  <path d="M 764 576 L 764 635" stroke="#334155" stroke-width="2" stroke-dasharray="6,4" fill="none" marker-end="url(#arrow)"/>
+  <rect x="530" y="592" width="468" height="26" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="764" y="610" font-size="12" font-weight="700" fill="#1E293B" text-anchor="middle">Chama endpoints REST (JSON / Multipart Form-Data) [HTTP/HTTPS + JWT Bearer]</text>
+
+  <!-- CONTAINER 2: Backend API with Level 3 Components -->
+  <rect x="68" y="640" width="1392" height="536" rx="14" fill="#EFF6FF" stroke="#1168BD" stroke-width="2.4"/>
+  <rect x="92" y="625" width="690" height="32" rx="7" fill="#1168BD"/>
+  <text x="437" y="646" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">API RESTful Backend [Contêiner: Java 21, Spring Boot 4.1.1, Spring Security, JPA, Flyway]</text>
+
+  <!-- Level 3 Component 1: Security & JWT -->
+  <g filter="url(#shadow)">
+    <rect x="92" y="672" width="520" height="132" rx="10" fill="#85BBF0" stroke="#3C7FC0" stroke-width="1.6"/>
+    <text x="352" y="698" font-size="15.5" font-weight="700" fill="#0F172A" text-anchor="middle">Segurança, Autenticação JWT e Filtros RBAC</text>
+    <text x="352" y="717" font-size="12" font-weight="600" fill="#1E3A8A" text-anchor="middle">[Componente: Spring Security + Auth0 java-jwt]</text>
+    <text x="352" y="741" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">SecurityConfig • JwtAuthenticationFilter • TokenService</text>
+    <text x="352" y="758" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">IfceGestorAccessFilter • IfceBolsistaAccessFilter • ProblemHandler</text>
+    <text x="352" y="782" font-size="11.5" fill="#1E293B" text-anchor="middle">Valida tokens stateless e restringe rotas pelos 5 papéis canônicos.</text>
+  </g>
+
+  <!-- Level 3 Component 2: Controllers & ProblemDetail -->
+  <g filter="url(#shadow)">
+    <rect x="646" y="672" width="790" height="132" rx="10" fill="#85BBF0" stroke="#3C7FC0" stroke-width="1.6"/>
+    <text x="1041" y="698" font-size="15.5" font-weight="700" fill="#0F172A" text-anchor="middle">Controladores REST (17 Controllers) &amp; ProblemDetail (RFC 7807)</text>
+    <text x="1041" y="717" font-size="12" font-weight="600" fill="#1E3A8A" text-anchor="middle">[Componente: Spring Web MVC + @RestControllerAdvice + Jakarta Bean Validation]</text>
+    <text x="1041" y="741" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Arvore • FotoArvore • Especie • MovimentacaoMuda • SolicitacaoMuda • AssistentePlantio</text>
+    <text x="1041" y="758" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Compensacao • SubstituicaoBotanica • Dashboard • EducationalMaterial • Eventos • Sobre • Bairro</text>
+    <text x="1041" y="775" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Autenticacao • Usuario • Admin • Ifce</text>
+    <text x="1041" y="794" font-size="11.3" fill="#1E293B" text-anchor="middle">Recebe DTOs validados (@Valid), padroniza erros HTTP e devolve Response DTOs desacoplados.</text>
+  </g>
+
+  <!-- Arrow Security -> Controllers -->
+  <path d="M 612 738 L 642 738" stroke="#1D4ED8" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+
+  <!-- Level 3 Component 3: Domain Services -->
+  <g filter="url(#shadow)">
+    <rect x="92" y="838" width="1344" height="134" rx="10" fill="#85BBF0" stroke="#3C7FC0" stroke-width="1.6"/>
+    <text x="764" y="864" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">Camada de Serviços de Domínio, Regras de Negócio, PDF e Exportação</text>
+    <text x="764" y="883" font-size="12" font-weight="600" fill="#1E3A8A" text-anchor="middle">[Componente: Spring @Service / @Transactional + Mappers + Validadores + Apache PDFBox]</text>
+    <text x="764" y="908" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ArvoreService • FotoArvoreService • EspecieService • MovimentacaoMudaService • SolicitacaoMudaService • AssistentePlantioService</text>
+    <text x="764" y="926" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">CompensacaoService • SubstituicaoBotanicaService • CidadaoAcompanhamentoService • DashboardService • DashboardReportExporter</text>
+    <text x="764" y="944" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">EducationalMaterialService • EventosService • SobreIndicadoresService • UsuarioService • AdminUsuarioService • IfceBolsistaService</text>
+    <text x="764" y="963" font-size="11.5" fill="#1E293B" text-anchor="middle">Orquestra transações, calcula saldos de mudas/TCCA, emite PDFs (autorização de retirada e relatórios gerenciais PDF/CSV/XLSX) e garante rollback de uploads.</text>
+  </g>
+
+  <!-- Arrows Controllers/Security -> Services -->
+  <path d="M 352 804 L 352 834" stroke="#1D4ED8" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+  <path d="M 1041 804 L 1041 834" stroke="#1D4ED8" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+
+  <!-- Level 3 Component 4: Relational Persistence & Flyway -->
+  <g filter="url(#shadow)">
+    <rect x="92" y="1008" width="760" height="142" rx="10" fill="#85BBF0" stroke="#3C7FC0" stroke-width="1.6"/>
+    <text x="472" y="1035" font-size="15.5" font-weight="700" fill="#0F172A" text-anchor="middle">Camada de Persistência Relacional &amp; Migrations</text>
+    <text x="472" y="1054" font-size="12" font-weight="600" fill="#1E3A8A" text-anchor="middle">[Componente: Spring Data JPA + Hibernate ORM 7 (ddl-auto=validate) + Flyway]</text>
+    <text x="472" y="1079" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">19 Repositories JPA + ArvoreSpecifications (consultas dinâmicas)</text>
+    <text x="472" y="1098" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">TermoCompensacao • EntregaCompensacao • SolicitacaoSubstituicao • LaudoSupressao</text>
+    <text x="472" y="1116" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">MovimentacaoMuda • SolicitacaoMuda • Arvore • Especie • Usuario • Dashboard Entities</text>
+    <text x="472" y="1137" font-size="11.4" fill="#1E293B" text-anchor="middle">Schema versionado em migrations SQL (V1–V5 + V20261122/23) sem auto-DDL em produção.</text>
+  </g>
+
+  <!-- Level 3 Component 5: MinIO Storage Adapters -->
+  <g filter="url(#shadow)">
+    <rect x="886" y="1008" width="550" height="142" rx="10" fill="#85BBF0" stroke="#3C7FC0" stroke-width="1.6"/>
+    <text x="1161" y="1035" font-size="15.5" font-weight="700" fill="#0F172A" text-anchor="middle">Adaptadores de Armazenamento de Objetos</text>
+    <text x="1161" y="1054" font-size="12" font-weight="600" fill="#1E3A8A" text-anchor="middle">[Componente: MinIO SDK + MinioConfig / MinioClient]</text>
+    <text x="1161" y="1082" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">DocumentService • FotoArvoreStorage</text>
+    <text x="1161" y="1102" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">CompensacaoStorage • SubstituicaoBotanicaStorage</text>
+    <text x="1161" y="1126" font-size="11.5" fill="#1E293B" text-anchor="middle">Valida MIME/tamanho e gerencia upload, download (byte[])</text>
+    <text x="1161" y="1142" font-size="11.5" fill="#1E293B" text-anchor="middle">e exclusão/rollback sem expor URLs diretas do bucket.</text>
+  </g>
+
+  <!-- Arrows Services -> Persistence & Storage -->
+  <path d="M 472 972 L 472 1004" stroke="#1D4ED8" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+  <path d="M 1161 972 L 1161 1004" stroke="#1D4ED8" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+
+  <!-- Arrows Backend -> Databases -->
+  <path d="M 472 1150 L 472 1236" stroke="#334155" stroke-width="2" stroke-dasharray="6,4" fill="none" marker-end="url(#arrow)"/>
+  <rect x="292" y="1186" width="360" height="25" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="472" y="1203" font-size="11.8" font-weight="700" fill="#1E293B" text-anchor="middle">Lê/persiste dados e aplica Flyway [JDBC / TCP 5432]</text>
+
+  <path d="M 1161 1150 L 1161 1236" stroke="#334155" stroke-width="2" stroke-dasharray="6,4" fill="none" marker-end="url(#arrow)"/>
+  <rect x="981" y="1186" width="360" height="25" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="1161" y="1203" font-size="11.8" font-weight="700" fill="#1E293B" text-anchor="middle">Armazena e recupera binários [MinIO SDK / API S3]</text>
+
+  <!-- CONTAINER 3: PostgreSQL Cylinder -->
+  <g filter="url(#shadow)">
+    <path d="M 92 1258 A 370 22 0 0 1 832 1258 L 832 1368 A 370 22 0 0 1 92 1368 Z" fill="#1168BD" stroke="#0B4884" stroke-width="2"/>
+    <ellipse cx="462" cy="1258" rx="370" ry="22" fill="#257FD6" stroke="#0B4884" stroke-width="2"/>
+    <text x="462" y="1300" font-size="17.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Banco de Dados Relacional (arborize_db)</text>
+    <text x="462" y="1320" font-size="12.5" fill="#DBEAFE" text-anchor="middle">[Contêiner: PostgreSQL 15 • Schema gerenciado por Flyway]</text>
+    <text x="462" y="1342" font-size="12" fill="#EFF6FF" text-anchor="middle">20 tabelas: usuários, inventário georreferenciado, espécies, movimentações,</text>
+    <text x="462" y="1359" font-size="12" fill="#EFF6FF" text-anchor="middle">solicitações de mudas/substituição, laudos, TCCAs/entregas, eventos e métricas.</text>
+  </g>
+
+  <!-- CONTAINER 4: MinIO Cylinder -->
+  <g filter="url(#shadow)">
+    <path d="M 886 1258 A 275 22 0 0 1 1436 1258 L 1436 1368 A 275 22 0 0 1 886 1368 Z" fill="#1168BD" stroke="#0B4884" stroke-width="2"/>
+    <ellipse cx="1161" cy="1258" rx="275" ry="22" fill="#257FD6" stroke="#0B4884" stroke-width="2"/>
+    <text x="1161" y="1300" font-size="17.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Armazenamento de Objetos (Blob)</text>
+    <text x="1161" y="1320" font-size="12.5" fill="#DBEAFE" text-anchor="middle">[Contêiner: MinIO — Object Storage S3]</text>
+    <text x="1161" y="1342" font-size="12" fill="#EFF6FF" text-anchor="middle">Bucket arborize-materials: fotos de árvores/invasoras,</text>
+    <text x="1161" y="1359" font-size="12" fill="#EFF6FF" text-anchor="middle">PDFs de TCCAs, recibos, laudos, biblioteca e banners.</text>
+  </g>
+
+  <!-- EXTERNAL SYSTEM: MapTiler & OpenStreetMap -->
+  <path d="M 1460 488 L 1586 488" stroke="#334155" stroke-width="2" stroke-dasharray="6,4" fill="none" marker-end="url(#arrow)"/>
+  <rect x="1488" y="424" width="94" height="54" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="1535" y="442" font-size="11" font-weight="700" fill="#1E293B" text-anchor="middle">Tiles e</text>
+  <text x="1535" y="456" font-size="11" font-weight="700" fill="#1E293B" text-anchor="middle">Geocoding</text>
+  <text x="1535" y="470" font-size="10.2" fill="#475569" text-anchor="middle">[HTTPS/JSON]</text>
+
+  <g filter="url(#shadow)">
+    <rect x="1590" y="400" width="370" height="176" rx="12" fill="#667085" stroke="#475467" stroke-width="2"/>
+    <text x="1775" y="444" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">MapTiler &amp; OpenStreetMap</text>
+    <text x="1775" y="466" font-size="12.5" fill="#E2E8F0" text-anchor="middle">[Sistema Externo: Web Mapping &amp; Geocoding]</text>
+    <text x="1775" y="496" font-size="12.5" fill="#F8FAFC" text-anchor="middle">Provedor externo de tiles vetoriais de ruas,</text>
+    <text x="1775" y="514" font-size="12.5" fill="#F8FAFC" text-anchor="middle">imagens de satélite e geocodificação direta</text>
+    <text x="1775" y="532" font-size="12.5" fill="#F8FAFC" text-anchor="middle">e reversa para o inventário arbóreo.</text>
+  </g>
+
+  <!-- RIGHT PANEL: LEGEND & ARCHITECTURAL SUMMARY -->
+  <g filter="url(#shadow)">
+    <rect x="1590" y="640" width="370" height="792" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8"/>
+    <rect x="1590" y="640" width="370" height="48" rx="14" fill="#173D32"/>
+    <rect x="1590" y="666" width="370" height="22" fill="#173D32"/>
+    <text x="1775" y="670" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Legenda — Modelo C4</text>
+
+    <!-- Legend Items -->
+    <rect x="1616" y="710" width="48" height="32" rx="6" fill="#08427B"/>
+    <text x="1678" y="724" font-size="13" font-weight="700" fill="#0F172A">Pessoa (Ator)</text>
+    <text x="1678" y="741" font-size="11.5" fill="#334155">Usuários humanos do sistema (Nível 1)</text>
+
+    <rect x="1616" y="762" width="48" height="32" rx="6" fill="#1168BD"/>
+    <text x="1678" y="776" font-size="13" font-weight="700" fill="#0F172A">Contêiner de Software / Dados</text>
+    <text x="1678" y="793" font-size="11.5" fill="#334155">SPA, API REST, PostgreSQL, MinIO (Nível 2)</text>
+
+    <rect x="1616" y="814" width="48" height="32" rx="6" fill="#85BBF0" stroke="#3C7FC0"/>
+    <text x="1678" y="828" font-size="13" font-weight="700" fill="#0F172A">Componente Interno</text>
+    <text x="1678" y="845" font-size="11.5" fill="#334155">Módulos da API Spring Boot (Nível 3)</text>
+
+    <rect x="1616" y="866" width="48" height="32" rx="6" fill="#667085"/>
+    <text x="1678" y="880" font-size="13" font-weight="700" fill="#0F172A">Sistema Externo</text>
+    <text x="1678" y="897" font-size="11.5" fill="#334155">MapTiler &amp; OpenStreetMap (Nível 1/2)</text>
+
+    <rect x="1616" y="918" width="48" height="32" rx="6" fill="#F8FAFC" stroke="#475569" stroke-dasharray="5,3" stroke-width="1.8"/>
+    <text x="1678" y="932" font-size="13" font-weight="700" fill="#0F172A">Fronteira do Sistema</text>
+    <text x="1678" y="949" font-size="11.5" fill="#334155">Delimita os contêineres do Arborize</text>
+
+    <path d="M 1616 984 L 1662 984" stroke="#334155" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+    <text x="1678" y="982" font-size="13" font-weight="700" fill="#0F172A">Fluxo / Chamada Síncrona</text>
+    <text x="1678" y="999" font-size="11.5" fill="#334155">Direção, ação e protocolo [Tecnologia]</text>
+
+    <line x1="1616" y1="1026" x2="1934" y2="1026" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <!-- Architectural Summary -->
+    <text x="1616" y="1056" font-size="14.5" font-weight="700" fill="#173D32">Resumo Arquitetural (Sprint 3)</text>
+
+    <text x="1616" y="1084" font-size="12.5" font-weight="700" fill="#0F172A">• Padrão Arquitetural:</text>
+    <text x="1626" y="1102" font-size="11.8" fill="#334155">SPA Desacoplada + API REST em camadas</text>
+    <text x="1626" y="1118" font-size="11.8" fill="#334155">(Controller → Service → Repository)</text>
+
+    <text x="1616" y="1146" font-size="12.5" font-weight="700" fill="#0F172A">• Autenticação &amp; Autorização:</text>
+    <text x="1626" y="1164" font-size="11.8" fill="#334155">Spring Security Stateless (JWT Bearer) +</text>
+    <text x="1626" y="1180" font-size="11.8" fill="#334155">RBAC (5 papéis) e filtros de escopo IFCE</text>
+
+    <text x="1616" y="1208" font-size="12.5" font-weight="700" fill="#0F172A">• Governança de Schema:</text>
+    <text x="1626" y="1226" font-size="11.8" fill="#334155">Flyway Migrations + Hibernate</text>
+    <text x="1626" y="1242" font-size="11.8" fill="#334155">ddl-auto=validate (PostgreSQL 15)</text>
+
+    <text x="1616" y="1270" font-size="12.5" font-weight="700" fill="#0F172A">• Padronização de Erros:</text>
+    <text x="1626" y="1288" font-size="11.8" fill="#334155">RFC 7807 (ProblemDetail) via</text>
+    <text x="1626" y="1304" font-size="11.8" fill="#334155">@RestControllerAdvice e ProblemHandlers</text>
+
+    <text x="1616" y="1332" font-size="12.5" font-weight="700" fill="#0F172A">• Infraestrutura (Docker Compose):</text>
+    <text x="1626" y="1350" font-size="11.8" fill="#334155">PostgreSQL 15 (:5433) • MinIO (:9000/:9001)</text>
+    <text x="1626" y="1366" font-size="11.8" fill="#334155">Spring Boot (:8080) • Vite SPA (:5173)</text>
+    <text x="1626" y="1394" font-size="11" fill="#64748B">Branch de referência: deploy/tunnel-local</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="40" y1="1468" x2="1960" y2="1468" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="44" y="1495" font-size="12.5" fill="#475569">Projeto Arborize — Autarquia Municipal de Meio Ambiente de Quixadá (AMMA) em parceria com o IFCE</text>
+  <text x="1956" y="1495" font-size="12.5" fill="#475569" text-anchor="end">Arquitetura de Software — Modelo C4 (Níveis 1, 2 e 3)</text>
+</svg>
