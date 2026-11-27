@@ -17,11 +17,17 @@ public class MinioConfig {
     @Value("${minio.secret.key}")
     private String secretKey;
 
+    @Value("${minio.region:}")
+    private String region;
+
     @Bean
     public MinioClient minioClient() {
-        return MinioClient.builder()
+        MinioClient.Builder builder = MinioClient.builder()
                 .endpoint(url)
-                .credentials(accessKey, secretKey)
-                .build();
+                .credentials(accessKey, secretKey);
+        if (region != null && !region.isBlank()) {
+            builder.region(region.trim());
+        }
+        return builder.build();
     }
 }
