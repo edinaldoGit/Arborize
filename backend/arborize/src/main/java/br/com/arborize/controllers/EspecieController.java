@@ -5,11 +5,13 @@ import br.com.arborize.dtos.response.EspecieResponseDTO;
 import br.com.arborize.services.EspecieService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.CacheControl;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.time.Duration;
 import java.util.List;
 
 @RestController
@@ -87,6 +89,7 @@ public class EspecieController {
 
             return ResponseEntity.ok()
                     .contentType(MediaType.parseMediaType(contentType))
+                    .cacheControl(CacheControl.maxAge(Duration.ofHours(1)).cachePublic())
                     .body(imagemBytes);
         } catch (Exception e) {
             System.err.println("ERRO AO CARREGAR IMAGEM DA ESPÉCIE " + id + ": " + e.getMessage());

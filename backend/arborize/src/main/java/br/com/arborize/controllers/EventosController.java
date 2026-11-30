@@ -5,11 +5,13 @@ import br.com.arborize.dtos.response.EventosResponseDTO;
 import br.com.arborize.services.EventosService;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.CacheControl;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.time.Duration;
 import java.util.List;
 
 @RestController
@@ -65,6 +67,7 @@ public class EventosController {
 
             return ResponseEntity.ok()
                     .contentType(MediaType.parseMediaType(contentType))
+                    .cacheControl(CacheControl.maxAge(Duration.ofHours(1)).cachePublic())
                     .body(imagemBytes);
         } catch (Exception e) {
             e.printStackTrace();

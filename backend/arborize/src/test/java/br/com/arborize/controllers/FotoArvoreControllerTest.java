@@ -117,7 +117,7 @@ class FotoArvoreControllerTest {
                     .andExpect(status().isOk()).andExpect(content().contentType(formato[1]))
                     .andExpect(content().bytes(bytes)).andExpect(header().longValue("Content-Length",bytes.length))
                     .andExpect(header().string("X-Content-Type-Options","nosniff"))
-                    .andExpect(header().string("Cache-Control","no-store"))
+                    .andExpect(header().string("Cache-Control","max-age=3600, public"))
                     .andExpect(header().string("Content-Disposition","inline; filename=\"arvore-42-foto-7\""))
                     .andExpect(header().doesNotExist("Location"));
         }

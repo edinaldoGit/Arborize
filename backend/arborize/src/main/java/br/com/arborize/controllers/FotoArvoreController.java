@@ -10,6 +10,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
+import java.time.Duration;
 import java.util.List;
 
 @RestController
@@ -45,7 +46,7 @@ public class FotoArvoreController {
         return ResponseEntity.ok()
                 .contentType(MediaType.parseMediaType(foto.metadados().contentType()))
                 .contentLength(conteudo.length)
-                .cacheControl(CacheControl.noStore())
+                .cacheControl(CacheControl.maxAge(Duration.ofHours(1)).cachePublic())
                 .header("X-Content-Type-Options", "nosniff")
                 .header(HttpHeaders.CONTENT_DISPOSITION, ContentDisposition.inline()
                         .filename("arvore-" + id + "-foto-" + fotoId).build().toString())

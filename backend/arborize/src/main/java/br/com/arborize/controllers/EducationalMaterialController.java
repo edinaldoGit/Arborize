@@ -5,12 +5,14 @@ import br.com.arborize.dtos.response.EducationalMaterialResponseDTO;
 import br.com.arborize.enums.MaterialCategory;
 import br.com.arborize.services.EducationalMaterialService;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.CacheControl;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.time.Duration;
 import java.util.List;
 import java.util.Map;
 
@@ -96,6 +98,7 @@ public class EducationalMaterialController {
 
         HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.IMAGE_JPEG); // ou detecte o tipo original
+        headers.setCacheControl(CacheControl.maxAge(Duration.ofHours(1)).cachePublic());
 
         return new ResponseEntity<>(coverBytes, headers, HttpStatus.OK);
     }
